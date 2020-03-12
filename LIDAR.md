@@ -15,7 +15,7 @@ The sensor is wired up to PIN3 and PIN5 on Raspberry Pi-zero (or Raspberry Pi-3B
 
 **MECHANISM**:
 
-The sensor uses the timing between the transmitted laser and received laser to calculate the distance to the detected object.  The sensor is triggered using the start_ranging function followed by the ranging mode (LONG/SHORT/MEDIUM). The sensor returns the measured distance using get_measurement function. Once the data is received, it is important to close the connection to the sensor using stop_ranging function and close_connection function.  Please refer to the library link for example code as well as other library functions such as polling rate and timings.
+The sensor uses the timing between the transmitted laser and received laser to calculate the distance to the detected object.  The sensor is triggered using the **start_ranging** function followed by the ranging mode (LONG/SHORT/MEDIUM). The sensor returns the measured distance using **get_measurement** function. Once the data is received, it is important to close the connection to the sensor using **stop_ranging** function and close_connection function.  Please refer to the library link for example code as well as other library functions such as polling rate and timings.
  
 _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is too close to the ground, this happens when the transmitted cone hits the ground just below the sensor instead of the object far way.  It is advisable to use the sensor at an appropriate height from the platform (at least 5 cm off the platform). Please refer to the data sheet for the detection cone and angles.
 
