@@ -1,6 +1,6 @@
 This page explains the serial communication between the Raspi and the Arduino. 
 
-LINKS: 	
+**LINKS**: 	
 
 https://www.elinux.org/Serial_port_programming
 	
