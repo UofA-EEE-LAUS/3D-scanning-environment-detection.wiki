@@ -3,7 +3,7 @@
 
 **USEFUL LINKS**: http://ros-developer.com/2019/04/10/kalman-filter-explained-with-python-code-from-scratch/
 
-**LIBRARY**: The implementation of Kalman filter was custom and it does not include any libraries except for processing matrices. It used NumPy as the base for all matrix operations. Please refer to the original documentation from NumPy website for more details.
+**LIBRARY**: The implementation of Kalman filter was custom and it does not include any libraries except for processing matrices. It uses NumPy as the base for all matrix operations. Please refer to the original documentation from NumPy website for more details.
 
 **OVERVIEW:**
 
