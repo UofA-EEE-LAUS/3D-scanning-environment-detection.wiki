@@ -36,6 +36,7 @@ _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is 
 	Connect SCL line to the PIN5 of the Pi(Refer to your Raspi pinout diagram)
 	Rest of the connections XSHUT and GPIO are not necessary for distance measurements.
 **STEP 3:** Download the library to use the sensor, check library link for instructions and examples.
+
 Library: https://github.com/melopero/Melopero_VL53L1X
 
 **STEP 4:** Make a new file/script in python, copy all the code from Lidar function and call the function.
