@@ -49,16 +49,4 @@ Alphatrimmer is a 2-step filter that filters out statically unlikely noise from 
 
 ### COMPLEMENTARY FILTER
 
-**LIBRARY**: The implementation of complementary filter was custom, and it does not include any libraries.
-
-**OVERVIEW**: 
-
-The alpha-trimmed mean filter is based on order statistics and varies between a median and a mean filter. It is used when a signal contains both short and long tailed types of noise (e.g. both Gaussian and salt and pepper noise). It is a variation of a 2D filter used in image processing adapted for 1D signal processing. It is similar in process to a moving mean filter for a stream of data. 
-
-**MECHANISM**:
-Alphatrimmer is a 2-step filter that filters out statically unlikely noise from the signal. 
-
-**STEP 1**: The filter creates a window of variable length(can be adjusted in the code) to move over the stream of data and once the window size has been populated with enough readings, the window is passed onto the next step.
-
-**STEP 2**: The filter takes an alpha size as an input to decide the length of the trimmer, this can be specified in the code. Please refer to in code comments for more details. Once the Alpha size is decided, the filter now sorts the values in ascending order and “trims” off the alphasize/2 number of elements from the start of the sorted list as well as the end. This ensure that all values output from the filter are values that were captured within the same time frame of few milliseconds. Timing of the filter can be adjusted in the code. This ensures that all values output from the filter have no random high or low noise values.
-
+Work in progress
