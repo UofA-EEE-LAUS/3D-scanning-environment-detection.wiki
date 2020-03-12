@@ -19,11 +19,12 @@ _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is 
 
 _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is too close to the ground, this happens when the transmitted cone hits the ground just below the sensor instead of the object far way.  It is advisable to use the sensor at an appropriate height from the platform (at least 2 cm off the platform). Please refer to the data sheet for the detection cone and angles.
 
-**STEP 2**:  Connect the 5V line to the Vcc of the sensor Pin
-	Connect the GND line to GND of the sensor
-	Connect TRIGGER line to the PIN 7 of the Pi (Refer to Raspi pin input diagram)
-	Connect ECHO line to the PIN 11 of the Pi (Refer to Raspi pin output diagram)
-        Pass the echo line through a voltage divider with 1K and 2K resistors, pass the divider voltage to ECHO pin , refer to schematic for more details.
+**STEP 2**:   
+* Connect the 5V line to the Vcc of the sensor Pin
+* Connect the GND line to GND of the sensor
+* Connect TRIGGER line to the PIN 7 of the Pi (Refer to Raspi pin input diagram)
+* Connect ECHO line to the PIN 11 of the Pi (Refer to Raspi pin output diagram)
+* Pass the echo line through a voltage divider with 1K and 2K resistors, pass the divider voltage to ECHO pin , refer to schematic for more details.
 	
 **STEP 3**: Set up the GPIO board type by using GPIO.setmode(GPIO.BOARD). Set up the input pin 	(echo) and output pin (triggering) by using GPIO.setup(TRIG, GPIO.OUT) and 	GPIO.setup(ECHO, GPIO.IN). Set up to ignore all warnings from the sensor about echo lines 	by using GPIO.setwarnings(False).  
 
@@ -31,7 +32,7 @@ _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is 
 
 **STEP 5**: Start the transmitter using GPIO.output(TRIG, True) and wait for the response from Echo, 	once received, process the time delay using pulse_start = time.time() and pulse_end = 	time.time()
 
-**STEP 6**: Once the time delay has been established, multiply the result with 17150(speed of 	sound in cm/s). The final distance is calculated by sonar = round(distance+1.15, 2), we have 	to add 1.152(calibration) based on the detection range provided in the data sheet. 
+**STEP 6**: Once the time delay has been established, multiply the result with 17150(speed of 	sound in cm/s). The final distance is calculated by **sonar = round(distance+1.15, 2)**, we have 	to add 1.152(calibration) based on the detection range provided in the data sheet. 
 
 **STEP 7**: Clean all GPIO configuration once the process is done by using GPIO.cleanup()
 
