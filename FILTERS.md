@@ -25,7 +25,7 @@ The Kalman filter is a 7-step process that iterates recursively until the progra
 
 **STEP 6**: The filter now calculates the current state using the predicted state in step1 and Kalman gain in step5 and outputs the new measurements. 
 
-**STEP 7**: The filter now updates the process covariance matrix from step using the new data and the errors calculated for the next iteration of the filter.
+**STEP 7**: The filter now updates the process covariance matrix from step 2 using the new data and the errors calculated for the next iteration of the filter.
 
 --------------------------------------------------------------------------------------------------------------------------
 
