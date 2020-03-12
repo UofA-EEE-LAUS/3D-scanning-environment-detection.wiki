@@ -17,9 +17,9 @@ The Kalman filter is a 7-step process that iterates recursively until the progra
 
 **STEP 2**: The filter calculates the process covariance matrix with the error in positions and error in velocity, this is calibration data which is obtained by testing the system with physical hardware. 
 
-**STEP 3**:The filter calculates predicted process covariance matrix based on the process covariance matrix and includes any errors in measurements. 
+**STEP 3**: The filter calculates predicted process covariance matrix based on the process covariance matrix and includes any errors in measurements. 
 
-**STEP 4**:The filter calculates the Kalman gain using the original data received and the predicted process covariance matrix. 
+**STEP 4**: The filter calculates the Kalman gain using the original data received and the predicted process covariance matrix. 
 
 **STEP 5**: The filter now adds the new measurements from the sensors along with any errors in observation due to physical hardware limitations and delay in processing.
 
