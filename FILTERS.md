@@ -1,5 +1,5 @@
 
-**KALMAN FILTER**
+### KALMAN FILTER
 
 **USEFUL LINKS**: http://ros-developer.com/2019/04/10/kalman-filter-explained-with-python-code-from-scratch/
 
@@ -29,7 +29,7 @@ The Kalman filter is a 7-step process that iterates recursively until the progra
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**ALPHATRIMMER**
+### ALPHATRIMMER
 
 **LIBRARY**: The implementation of Alphatrimmer filter was custom and it does not include any libraries.
 
@@ -47,7 +47,7 @@ Alphatrimmer is a 2-step filter that filters out statically unlikely noise from 
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**COMPLEMENTARY FILTER**
+### COMPLEMENTARY FILTER
 
 **LIBRARY**: The implementation of complementary filter was custom, and it does not include any libraries.
 
