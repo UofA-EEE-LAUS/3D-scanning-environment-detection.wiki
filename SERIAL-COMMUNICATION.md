@@ -6,7 +6,7 @@ https://www.elinux.org/Serial_port_programming
 	
 https://pyserial.readthedocs.io/en/latest/shortintro.html
 	
-**STEP 1:** 	Define a serial port using ser = serial.Serial(port=prt, baudrate=9600, 	parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, bytesize=serial.EIGHTBITS, 	timeout=dt). This serves as the serial object to call all serial functions associated with the 	library. Check Python3 serial communication for parameters and examples.
+**STEP 1:** 	Define a serial port using **ser = serial.Serial(port=prt, baudrate=9600, 	parity=serial.PARITY_NONE, stopbits=serial.STOPBITS_ONE, bytesize=serial.EIGHTBITS, 	timeout=dt)**. This serves as the serial object to call all serial functions associated with the 	library. Check Python3 serial communication for parameters and examples.
 
 _**NOTE**_: Define port as prt by **prt = '/dev/ttyACM0'. ACM(X)**, X values will change every time the device is disconnected and connected after a reboot or using different USB ports. Use the command **ls /dev/tty*** in the RaspberryPi shell to find out which port the device is connected to.
 
