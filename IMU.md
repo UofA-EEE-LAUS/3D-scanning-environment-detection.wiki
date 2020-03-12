@@ -30,6 +30,7 @@ The data collected through the IMU sensor can be passed through the complimentar
 **HOW-TO-USE**:
 
 **STEP 1**: Mount the sensor on platform (Breadboard or PCB)
+
 **STEP 2**:  Connect the 3.3V line to the VDD of the sensor Pin
 	Connect the GND line to GND of the sensor
 	Connect SDA line to PIN 3 of the Pi(Refer to your Raspi pinout diagram)
