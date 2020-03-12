@@ -30,11 +30,12 @@ The data collected through the LIDAR sensor can be passed through to one of the 
 
 _**NOTE**_: It is possible for the sensor to output wrong data if the sensor is too close to the ground, this happens when the transmitted cone hits the ground just below the sensor instead of the object far way.  It is advisable to use the sensor at an appropriate height from the platform (at least 5 cm off the platform). Please refer to the data sheet for the detection cone and angles.
 
-**STEP2:**  Connect the 3.3V line to the Vcc of the sensor Pin
-	Connect the GND line to GND of the sensor
-	Connect SDA line to PIN 3 of the Pi(Refer to your Raspi pinout diagram)
-	Connect SCL line to the PIN5 of the Pi(Refer to your Raspi pinout diagram)
-	Rest of the connections XSHUT and GPIO are not necessary for distance measurements.
+**STEP2:**  
+* Connect the 3.3V line to the Vcc of the sensor Pin
+* Connect the GND line to GND of the sensor
+* Connect SDA line to PIN 3 of the Pi(Refer to your Raspi pinout diagram)
+* Connect SCL line to the PIN5 of the Pi(Refer to your Raspi pinout diagram)
+* Rest of the connections, XSHUT and GPIO are not necessary for distance measurements.
 
 **STEP 3:** Download the library to use the sensor, check library link for instructions and examples.
 
