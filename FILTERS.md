@@ -41,7 +41,7 @@ The alpha-trimmed mean filter is based on order statistics and varies between a 
 
 Alphatrimmer is a 2-step filter that filters out statically unlikely noise from the signal. 
 
-**STEP 1**: The filter creates a window of variable length(can be adjusted in the code) to move over the stream of data and once the window size has been populated with enough readings, the window is passed onto the next step.
+**STEP 1**: The filter creates a window of variable length (can be adjusted in the code) to move over the stream of data and once the window size has been populated with enough readings, the window is passed onto the next step.
 
 **STEP 2**: The filter takes an alpha size as an input to decide the length of the trimmer, this can be specified in the code. Please refer to in code comments for more details. Once the Alpha size is decided, the filter now sorts the values in ascending order and “trims” off the alphasize/2 number of elements from the start of the sorted list as well as the end. This ensure that all values output from the filter are values that were captured within the same time frame of few milliseconds. Timing of the filter can be adjusted in the code. This ensures that all values output from the filter have no random high or low noise values.
 
