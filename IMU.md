@@ -18,7 +18,12 @@ The sensor has 13 pins in total. Connect the GND to ground of the Pi, and VDD to
 **MECHANISM**:
 
 The sensor notes the changes in magnetic fields due to rotation and uses the data to output acceleration, orientation, angular velocity and magnetometer values. 
-The **IMPORTING THE IMU** part of the code imports all the C libraries used by the sensors into a Python wrapper. This imports an object file created by the compiler to be used as an intermediary for Python wrapping. First the IMU object is created using the **imu = lib.lsm9ds1_create()** line, this allows us to use the functions available for the sensor to be used in parsing data and outputs.      **lib.lsm9ds1_calibrate(imu)** is used to internally calibrate the sensor every time it has been initiated. Other calibration is required (refer to comments in the code). **While lib.lsm9ds1_gyroAvailable(imu) == 0**, **lib.lsm9ds1_accelAvailable(imu) == 0**, **lib.lsm9ds1_magAvailable(imu) == 0**  lines check for the availability of readings from gyroscope, accelerometer and magnetometer. **lib.lsm9ds1_readGyro(imu), lib.lsm9ds1_readAccel(imu), lib.lsm9ds1_readMag(imu)** read the output from the sensors on IMU. These readings are stored in the variables gx,gy,gz for gyroscope, ax,ay,az for the accelerometer and mx,my,mz for the magnetometer. These readings are parsed through the complimentary filter to obtain our results in rotation and angular velocity. 
+
+The **IMPORTING THE IMU** part of the code imports all the C libraries used by the sensors into a Python wrapper. This imports an object file created by the compiler to be used as an intermediary for Python wrapping. 
+First the IMU object is created using the `imu = lib.lsm9ds1_create()` line, this allows us to use the functions available for the sensor to be used in parsing data and outputs.
+`lib.lsm9ds1_calibrate(imu) `is used to internally calibrate the sensor every time it has been initiated. Other calibration is required (refer to comments in the code).
+ `While lib.lsm9ds1_gyroAvailable(imu) == 0`, `lib.lsm9ds1_accelAvailable(imu) == 0`, `lib.lsm9ds1_magAvailable(imu) == 0`  lines check for the availability of readings from gyroscope, accelerometer and magnetometer.
+` lib.lsm9ds1_readGyro(imu), lib.lsm9ds1_readAccel(imu), lib.lsm9ds1_readMag(imu)` read the output from the sensors on IMU. These readings are stored in the variables gx,gy,gz for gyroscope, ax,ay,az for the accelerometer and mx,my,mz for the magnetometer. These readings are parsed through the complimentary filter to obtain our results in rotation and angular velocity. 
 
 
 **FILTERS**:
